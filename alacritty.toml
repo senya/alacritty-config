@@ -1,0 +1,12 @@
+[selection]
+save_to_clipboard = true
+[font]
+size = 11
+#normal = { family = "FiraCode Nerd Font Mono", style = "Regular" }
+#bold = { family = "FiraCode Nerd Font Mono", style = "Bold" }
+#italic = { family = "FiraCode Nerd Font Mono", style = "Italic" }
+normal = { family = "BlexMono Nerd Font Mono", style = "Regular" }
+bold = { family = "BlexMono Nerd Font Mono", style = "Bold" }
+italic = { family = "BlexMono Nerd Font Mono", style = "Italic" }
+[terminal]
+shell = "/usr/bin/fish"
