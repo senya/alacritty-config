@@ -15,3 +15,9 @@ bold = { family = "BlexMono Nerd Font Mono", style = "Bold" }
 italic = { family = "BlexMono Nerd Font Mono", style = "Italic" }
 [terminal]
 shell = "/usr/bin/fish"
+
+# Отключить обработку Ctrl+L в Alacritty, передавать в терминал
+[[keyboard.bindings]]
+key = "L"
+mods = "Control"
+chars = "\u000C"  # Ctrl+L character (0x0C) in Unicode format
