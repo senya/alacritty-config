@@ -1,3 +1,8 @@
+[env]
+# Убедимся, что переменные окружения установлены правильно
+HOME = "/home/vsementsov"
+XDG_CACHE_HOME = "/home/vsementsov/.cache"
+
 [selection]
 save_to_clipboard = true
 [font]
